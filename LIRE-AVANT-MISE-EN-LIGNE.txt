@@ -1,0 +1,23 @@
+PORTFOLIO COP — INTÉGRATION DE LA DÉMO VALIDÉE
+Base connectée : portfolio-cop-test-main(3).zip.
+Interface et fonctionnalités : portfolio-cop-demo-navigation-corrigee(4).html.
+
+INTÉGRÉ :
+- Démo validée : toile d’araignée, autoévaluations, évolution, questions flash, notifications,
+  carnet de pratique, vue référente et modes de démonstration.
+- Connexion réelle Supabase et déconnexion rétablies depuis la version existante.
+- Fichiers existants logo-cop.png et src/config.js conservés.
+- PWA : manifest.webmanifest, sw.js, icônes installables iPhone / Android.
+- Domaine des nouvelles inscriptions : @etudiant.cop-osteopathie.fr.
+
+NON VÉRIFIÉ EN PRODUCTION :
+- Authentification et sauvegardes réelles (nécessitent un test avec les comptes).
+- Politiques Supabase RLS pour lecture de la liste des étudiants autorisés.
+- Affichage des 197 étudiants : la connexion actuelle lit la table profiles, qui ne
+  contient que les étudiants ayant déjà un profil. Ne pas promettre les 197 avant correction.
+- Les notifications sont affichées dans l'application lors de son ouverture ;
+  ce ne sont pas des notifications push système.
+- L'application nécessite Internet pour l'authentification et les sauvegardes.
+
+Ne pas publier directement sur le site existant avant un test de connexion et
+une sauvegarde du dépôt. Aucune donnée Supabase n'a été modifiée.
